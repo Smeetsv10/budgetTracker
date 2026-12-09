@@ -20,6 +20,8 @@ class SelectedCategoryCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final values = selectedCategory.monthlyValues;
+    final monthlyAverage =
+        values.isEmpty ? 0.0 : selectedCategory.yearlyTotal / values.length;
 
     // First, try to find the index in the income categories
     int catIndex = data.incomeCategories.indexWhere(
@@ -83,6 +85,17 @@ class SelectedCategoryCard extends StatelessWidget {
                     : Colors.redAccent,
                 fontSize: 16,
                 fontWeight: FontWeight.w600,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(
+              'Monthly average: €${monthlyAverage.toStringAsFixed(2)}',
+              style: TextStyle(
+                color: selectedCategory.type == TransactionType.income
+                    ? Colors.tealAccent
+                    : Colors.redAccent,
+                fontSize: 14,
+                fontWeight: FontWeight.w500,
               ),
             ),
             const SizedBox(height: 16),

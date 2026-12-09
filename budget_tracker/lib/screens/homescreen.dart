@@ -1,7 +1,6 @@
 import 'package:budget_tracker/classes/gsheetManager.dart';
 import 'package:budget_tracker/utils/category_utils.dart';
 import 'package:budget_tracker/widgets/budget_pie_chart_card.dart';
-import 'package:budget_tracker/widgets/monthly_average_overview.dart';
 import 'package:budget_tracker/widgets/monthly_pie_chart_card.dart';
 import 'package:budget_tracker/widgets/selected_category_card.dart';
 import 'package:flutter/material.dart';
@@ -125,8 +124,6 @@ class _HomeScreenState extends State<HomeScreen> {
                   ),
                   const SizedBox(height: 20),
                 ],
-                MonthlyAverageOverview(categories: data.categories),
-                const SizedBox(height: 20),
                 MonthlyOverviewSection(categories: data.categories),
                 const SizedBox(height: 20),
                 const SizedBox(height: 20),
