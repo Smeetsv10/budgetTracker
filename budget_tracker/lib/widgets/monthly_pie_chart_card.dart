@@ -1,5 +1,4 @@
 import 'package:budget_tracker/classes/gsheetManager.dart';
-import 'package:budget_tracker/utils/category_utils.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
 
@@ -214,8 +213,6 @@ class _MonthlyPieChartCardState extends State<MonthlyPieChartCard> {
                       itemCount: activeCategories.length,
                       itemBuilder: (context, index) {
                         final entry = activeCategories[index];
-                        final val =
-                            entry.monthlyValues[widget.monthIndex].abs();
                         final isTouched = _touchedIndex == index;
                         final masterIndex = widget.categories.indexOf(entry);
 

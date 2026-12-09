@@ -2,7 +2,6 @@ import 'package:budget_tracker/classes/gsheetManager.dart';
 import 'package:budget_tracker/utils/category_utils.dart';
 import 'package:fl_chart/fl_chart.dart';
 import 'package:flutter/material.dart';
-import 'dart:math' as math;
 
 class BudgetPieChartCard extends StatefulWidget {
   final String title;

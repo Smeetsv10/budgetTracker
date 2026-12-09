@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:budget_tracker/screens/screenManager.dart';
 import 'package:budget_tracker/screens/homescreen.dart';
 
 void main() {
